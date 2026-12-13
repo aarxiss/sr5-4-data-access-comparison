@@ -110,7 +110,7 @@ internal sealed class ClientEntity
 
 internal sealed class MainForm : Form
 {
-    private readonly DataGridView grid = new() { Dock = DockStyle.Fill, BackgroundColor = Color.White, ReadOnly = true, AllowUserToAddRows = false, AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill, RowHeadersVisible = false };
+    private readonly DataGridView grid = new() { Dock = DockStyle.Fill, BackgroundColor = Color.White, DefaultCellStyle = new DataGridViewCellStyle { SelectionBackColor = Color.White, SelectionForeColor = Color.Black }, ReadOnly = true, AllowUserToAddRows = false, AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill, RowHeadersVisible = false };
     private readonly Label status = new() { Dock = DockStyle.Bottom, Height = 34, TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(8), Font = new Font("Segoe UI", 10) };
     private readonly Label comparison = new() { Dock = DockStyle.Bottom, Height = 64, TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(8), Font = new Font("Segoe UI", 9), Text = "ADO.NET — явні SQL-команда та читач рядків.\nDapper — SQL зберігається, рядки автоматично відображаються на об'єкти. EF Core — LINQ, модель та проєкція без відстеження змін." };
 
